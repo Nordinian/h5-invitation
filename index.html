@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>动植物共生纪 - 活动邀请函</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 音乐控制按钮 -->
+    <div class="music-control" id="musicControl">
+        <div class="music-icon">
+            <span class="note">♪</span>
+        </div>
+    </div>
+
+    <!-- 背景音乐 - 轻松欢快轻音乐 (Free Music Archive) -->
+    <audio id="bgMusic" loop preload="auto" playsinline webkit-playsinline x5-playsinline>
+        <source src="https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Tours/Enthusiast/Tours_-_01_-_Enthusiast.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- 页面容器 -->
+    <div class="page-container">
+        <!-- 第一页：海报页 -->
+        <div class="page page-1 active" id="page1">
+            <div class="poster-container">
+                <img src="poster.jpg" alt="活动海报" class="poster-img">
+            </div>
+            <div class="swipe-hint">
+                <div class="swipe-arrow">↓</div>
+                <span>滑动查看导航</span>
+            </div>
+        </div>
+
+        <!-- 第二页：导航定位页 -->
+        <div class="page page-2" id="page2">
+            <div class="nav-container">
+                <!-- 背景图 -->
+                <div class="nav-bg">
+                    <img src="poster.jpg" alt="背景" class="nav-bg-img">
+                    <!-- 遮罩层，只显示上半部分 -->
+                    <div class="nav-mask"></div>
+                </div>
+
+                <!-- 导航内容区域 -->
+                <div class="nav-content">
+                    <div class="nav-box">
+                        <h2 class="nav-title">📍 交通导航</h2>
+
+                        <div class="nav-item">
+                            <div class="nav-icon">🚌</div>
+                            <div class="nav-info">
+                                <h3>公共交通</h3>
+                                <p>集合定位：国家植物园北园东南门-售票处</p>
+                                <a href="https://apis.map.qq.com/uri/v1/marker?marker=coord:40.002,116.207;title:国家植物园北园东南门-售票处;addr:北京市海淀区香山路北京植物园(南门)附近&referer=myapp" target="_blank" class="nav-link">
+                                    <span class="location-icon">⬆</span>
+                                    国家植物园北园（东南门）
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="divider"></div>
+
+                        <div class="nav-item">
+                            <div class="nav-icon">🚗</div>
+                            <div class="nav-info">
+                                <h3>自驾</h3>
+                                <p>停车场定位：国家植物园管理处停车场</p>
+                                <a href="https://apis.map.qq.com/uri/v1/marker?marker=coord:40.001,116.205;title:国家植物园管理处停车场;addr:北京市海淀区香山街道香山路四王府91号香泉环岛西侧加油站西侧&referer=myapp" target="_blank" class="nav-link">
+                                    <span class="location-icon">⬆</span>
+                                    国家植物园管理处停车场
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-info">
+                            <h3>📞 活动联系人</h3>
+                            <p>邱琼：<a href="tel:13611267027" class="phone-link">136 1126 7027</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swipe-hint up">
+                <div class="swipe-arrow">↑</div>
+                <span>滑动返回海报</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页面指示器 -->
+    <div class="page-indicator">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
